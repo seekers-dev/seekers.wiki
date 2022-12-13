@@ -26,7 +26,7 @@ Their magnet can attract (positive magent strength) or repel (negative magnet st
 The magnet is considered "on" if its strength is unequal to zero.
 
 ### Disabled Seekers
-If two seekers hit, they are at risk of getting disabled.
+If two seekers collide, they are at risk of getting disabled.
 * If you have your magnet turned on, you will get disabled.
 * If both have the magnet turned off, both will get disabled.
 
