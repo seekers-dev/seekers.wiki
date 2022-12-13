@@ -55,14 +55,18 @@ To make this decision, it is aware of the whole game. This includes:
 * all camps
 * the passed playtime
 
-The following information is contained in every seeker:
+### Seeker Information
 * position, acceleration, velocity
-* player
+* player (owner)
 * magnet strength
 * target
 * time until they get enabled again
 
-The following information is contained in every goal:
+### Goal Information
 * position, acceleration, velocity
-* player of the camp they were in last
+* owner of the camp they were in last
 * time that they spent in that camp
+
+### Camp Information
+* position and dimensions
+* owner 
