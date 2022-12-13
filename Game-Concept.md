@@ -23,7 +23,7 @@ Seekers have two attributes:
 Seekers always accelerate with the same constant acceleration towards their target.
 
 Their magnet can attract (positive magent strength) or repel (negative magnet strength) goals. This is useful when transporting goals to the camps.
-The magnet is considered "on" if the strenght is unequal zero.
+The magnet is considered "on" if the strenght is unequal to zero.
 
 ### Disabled Seekers
 If two seekers hit, they are at risk of getting disabled.
