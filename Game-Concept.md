@@ -35,7 +35,7 @@ Disabled seekers don't accelerate and their magnet turns off. Seekers are disabl
 ## Goals
 Goals are physicals. 
 
-A player recieves a point when a goals stays in their camp for a certain amount of time.
+A player recieves a point when a goal stays in their camp for a certain amount of time.
 * The time spent in a camp is accumulated, that means it can temporarily exit the camp.
 * If the goal enterns another player's camp, its timer resets.
 
