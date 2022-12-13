@@ -48,7 +48,7 @@ Every time the AI is called, it can change the
 
 of each of it's seekers. 
 
-To make this decision it is aware of the whole game. This includes:
+To make this decision, it is aware of the whole game. This includes:
 * your own seekers
 * the seekers of your opponents
 * all goals
