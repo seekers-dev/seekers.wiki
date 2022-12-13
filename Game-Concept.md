@@ -42,11 +42,11 @@ A player recieves a point when a goal stays in their camp for a certain amount o
 When a goal is scored, it gets placed at a random location and gets assigned a different id.
 
 ## Players
-Every time the AI is called, it can
-1. change the **target**
-2. change the **magnet strength**
+Every time the AI is called, it can change the
+1. **target**
+2. **magnet strength**
 
-of it's seekers. 
+of each of it's seekers. 
 
 To make this decision it is aware of the whole game. This includes:
 * your own seekers
