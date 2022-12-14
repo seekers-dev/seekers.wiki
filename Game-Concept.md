@@ -8,12 +8,13 @@ Players recieve points by bringing balls, so called "goals", to their camp.
 In this image you see two AIs competing. Each AI gets assigned a color. 
 * The colored squares are the camps of their respective AI.
 * The colored big circles are the seekers of their respective AI.
-* The purple little circles are the goals.
+* The little purple circles are the goals.
 
 ## Physicals
 Every physical (seekers and goals) has a **velocity** as well as a **position**. They glide on the game surface with friction. The world is shaped like a torus, that means seekers come out the other side if they "hit a wall".
 
 > TODO: How does friction work, exactly?
+
 > TODO: Wich trajectory do the seekers follow?
 
 ## Seekers
