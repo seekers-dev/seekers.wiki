@@ -13,6 +13,9 @@ In this image you see two AIs competing. Each AI gets assigned a color.
 ## Physicals
 Every physical (seekers and goals) has a **velocity** as well as a **position**. They glide on the game surface with friction. The world is shaped like a torus, that means seekers come out the other side if they "hit a wall".
 
+> TODO: How does friction work, exactly?
+> TODO: Wich trajectory do the seekers follow?
+
 ## Seekers
 Seekers are physicals.
 
