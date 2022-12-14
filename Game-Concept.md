@@ -29,6 +29,10 @@ Seekers always accelerate with the same constant acceleration towards their targ
 Their magnet can attract (positive magent strength) or repel (negative magnet strength) goals. This is useful when transporting goals to the camps.
 The magnet is considered "on" if its strength is unequal to zero.
 
+> TODO: max speed
+
+> TODO: magnet slowdown
+
 ### Disabled Seekers
 If two seekers collide, they are at risk of getting disabled.
 * If you have your magnet turned on, you will get disabled.
