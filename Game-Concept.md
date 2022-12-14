@@ -6,8 +6,8 @@ Players recieve points by bringing balls, so called "goals", to their camp.
 ![](https://user-images.githubusercontent.com/37810842/207417325-30e82c8b-b53b-44e7-9d41-ca431dc579e2.png)
 
 In this image you see two AIs competing. Each AI gets assigned a color. 
-* The colored squares are the camps of the respective AIs.
-* The colored big circles are the seekers of the respective AI.
+* The colored squares are the camps of their respective AI.
+* The colored big circles are the seekers of their respective AI.
 * The purple little circles are the goals.
 
 ## Physicals
