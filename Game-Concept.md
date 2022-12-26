@@ -71,7 +71,7 @@ Every time the player's AI is called, it can change the
 1. **target**
 2. **magnet strength**
 
-of each of it's seekers. 
+of each of its seekers. 
 
 To make this decision, it is aware of the whole game. This includes and is limited to:
 * your own seekers
