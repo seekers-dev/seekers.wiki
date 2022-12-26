@@ -1,4 +1,4 @@
-The following is the default configuration, as in [`default_config.init`](../blob/master/default_config.ini):
+The following is the default configuration, as in [`default_config.ini`](../blob/master/default_config.ini):
 
 ## Global
 ```ini
