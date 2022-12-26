@@ -11,11 +11,23 @@ In this image you see two AIs competing. Each AI gets assigned a color.
 * The little purple circles are the goals.
 
 ## Physicals
-Every physical (seekers and goals) has a **velocity** as well as a **position**. They glide on the game surface with friction. The world is shaped like a torus, that means seekers come out the other side if they "hit a wall".
+Every physical (seekers and goals) has a **velocity** as well as a **position**. They glide on the game surface with friction. The world is shaped like a torus, that means seekers come out the other side if they "hit a wall". The world's dimensions are defined [here](https://github.com/seekers-dev/seekers/wiki/Configuration#map).
 
-> TODO: How does friction work, exactly?
+Physicals are always circles and thus have a radius as well as a mass. They always collide with each other elastically. These attributes are stored in the config as:
+* [`seeker.radius` / `seeker.mass`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker)
+* [`goal.radius` / `goal.mass`](https://github.com/seekers-dev/seekers/wiki/Configuration#goal)
 
-> TODO: Wich trajectory do the seekers follow?
+### Movement
+In "normal mode" (see [`physical.experimental-friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)), the following is performed every game step for every physical:
+1. The physical's velocity is multiplied by [`physical.friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)
+2. The physical's updated acceleration is added to its velocity. The lenght of the acceleration vector is always [`physical.max-speed`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)` * `[`physical.friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical). 
+3. The physical's velocity is added to its position.
+4. The physical's position is normalized to "wrap around the edges".
+
+Every goal's acceleration is just `0`.
+Every seeker's acceleration is `0` while it's disabled.
+
+One game step has the time of `1`.
 
 ## Seekers
 Seekers are physicals.
@@ -29,29 +41,27 @@ Seekers always accelerate with the same constant acceleration towards their targ
 Their magnet can attract (positive magent strength) or repel (negative magnet strength) goals. This is useful when transporting goals to the camps.
 The magnet is considered "on" if its strength is unequal to zero.
 
-> TODO: max speed
-
 ### Magnet Slowdown
-When the magnet of a seeker is turned on, its max speed gets multiplied by [`seeker.magnet-slowdown`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker), a value in the config.
+As long as the magnet of as seeker is turned on, its [`physical.max-speed`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical) gets multiplied by [`seeker.magnet-slowdown`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker). If the seeker turns its magnet back off, its `max-speed` resets.
 
 ### Disabled Seekers
 If two seekers collide, they are at risk of getting disabled.
 * If you have your magnet turned on, you will get disabled.
 * If both have the magnet turned off, both will get disabled.
 
-Disabled seekers don't accelerate and their magnet turns off. Seekers are disabled for a certain amount of time.
+Disabled seekers don't accelerate and their magnet turns off. Seekers are disabled for [`seeker.disabled-time`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker) ticks.
 
 ## Goals
 Goals are physicals. 
 
-A player recieves a point when a goal stays in their camp for a certain amount of time.
+A player recieves a point when a goal stays in their camp for [`goal.scoring-time`](https://github.com/seekers-dev/seekers/wiki/Configuration#goal) ticks.
 * The time spent in a camp is accumulated, that means it can temporarily exit the camp.
 * If the goal enters another player's camp, its timer resets.
 
 When a goal is scored, it gets placed at a random location and gets assigned a different id.
 
 ## Players
-Every time the AI is called, it can change the
+Every time the player's AI is called, it can change the
 1. **target**
 2. **magnet strength**
 
