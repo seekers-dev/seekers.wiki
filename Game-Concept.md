@@ -51,6 +51,12 @@ If two seekers collide, they are at risk of getting disabled.
 
 Disabled seekers don't accelerate and their magnet turns off. Seekers are disabled for [`seeker.disabled-time`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker) ticks.
 
+## Camps
+Every player has exacly one camp placed on the map. It does interact with physicals whatsoever and can be considered an overlay for a section of the map. 
+The size of a camp is defined [here](https://github.com/seekers-dev/seekers/wiki/Configuration#camp)
+
+They are important for scoring points as explained below:
+
 ## Goals
 Goals are physicals. 
 
