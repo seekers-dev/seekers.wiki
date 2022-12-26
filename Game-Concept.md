@@ -32,7 +32,7 @@ The magnet is considered "on" if its strength is unequal to zero.
 > TODO: max speed
 
 ### Magnet Slowdown
-When the magnet of a seeker is turned on, its max speed gets multiplied by [`seeker.magnet-slowdown`](wiki/Configuration#seeker), a value in the config.
+When the magnet of a seeker is turned on, its max speed gets multiplied by [`seeker.magnet-slowdown`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker), a value in the config.
 
 ### Disabled Seekers
 If two seekers collide, they are at risk of getting disabled.
