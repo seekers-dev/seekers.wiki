@@ -1,5 +1,6 @@
 The following is the default configuration, as in [`default_config.init`](../blob/master/default_config.ini):
 
+## Global
 ```ini
 [global]
 # don't wait until all players have joined before starting the game
@@ -18,17 +19,26 @@ players=2
 seekers=5
 # number of goals
 goals=6
+```
 
+## Map
+```ini
 [map]
 # map dimensions
 width=768
 height=768
+```
 
+## Camp
+```ini
 [camp]
 # camp dimensions
 width=55
 height=55
+```
 
+## Physical
+```ini
 [physical]
 # maximum velocity of any physical
 max-speed=5
@@ -37,7 +47,10 @@ friction=.02
 
 # enable experimental friction, as implemented by joendter
 experimental-friction=false
+```
 
+## Seeker
+```ini
 [seeker]
 # ratio of the thrust of a seeker when its magnet is active
 magnet-slowdown=.2
@@ -47,7 +60,10 @@ disabled-time=250
 radius=10
 # mass of a seeker
 mass=1
+```
 
+## Goal
+```ini
 [goal]
 # time until a goal gets scored
 scoring-time=100
