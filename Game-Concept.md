@@ -31,7 +31,8 @@ The magnet is considered "on" if its strength is unequal to zero.
 
 > TODO: max speed
 
-> TODO: magnet slowdown
+### Magnet Slowdown
+When the magnet of a seeker is turned on, its max speed gets multiplied by [`seeker.magnet-slowdown`](wiki/Configuration#seeker), a value in the config.
 
 ### Disabled Seekers
 If two seekers collide, they are at risk of getting disabled.
@@ -56,7 +57,7 @@ Every time the AI is called, it can change the
 
 of each of it's seekers. 
 
-To make this decision, it is aware of the whole game. This includes:
+To make this decision, it is aware of the whole game. This includes and is limited to:
 * your own seekers
 * the seekers of your opponents
 * all goals
