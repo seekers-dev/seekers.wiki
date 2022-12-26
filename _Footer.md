@@ -1,1 +1,1 @@
-# [View the Game Concept](wiki/Game-Concept)
+# [View the Game Concept first!](wiki/Game-Concept)
