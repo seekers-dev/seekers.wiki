@@ -1,5 +1,5 @@
 # Game Concept
-Players compete by controlling little circles called "seekers". Every player has an underlying program, its AI. The player with the most points after a certain time wins.
+Players compete by controlling little circles called "seekers". Every player has an underlying program, its AI. The player with the most points after [`global.playtime`](https://github.com/seekers-dev/seekers/wiki/Configuration#global) wins.
 
 Players recieve points by bringing balls, so called "goals", to their camp.
 
@@ -52,8 +52,8 @@ If two seekers collide, they are at risk of getting disabled.
 Disabled seekers don't accelerate and their magnet turns off. Seekers are disabled for [`seeker.disabled-time`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker) ticks.
 
 ## Camps
-Every player has exacly one camp placed on the map. It does interact with physicals whatsoever and can be considered an overlay for a section of the map. 
-The size of a camp is defined [here](https://github.com/seekers-dev/seekers/wiki/Configuration#camp)
+Every player has exacly one camp placed on the map. It doesn't interact with physicals whatsoever and can be considered an overlay for a section of the map. 
+The size of a camp is defined [here](https://github.com/seekers-dev/seekers/wiki/Configuration#camp).
 
 They are important for scoring points as explained below:
 
