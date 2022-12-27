@@ -44,9 +44,6 @@ height=55
 max-speed=5
 # friction of any physical
 friction=.02
-
-# enable experimental friction, as implemented by joendter
-experimental-friction=false
 ```
 
 ## Seeker
@@ -71,4 +68,13 @@ scoring-time=100
 radius=6
 # mass of a goal
 mass=.5
+```
+
+## Flags
+```ini
+[flags]
+# enable experimental friction, as implemented by joendter [bool]
+experimental-friction=false
+# enable student's t-test, this requires scipy [bool]
+t-test=false
 ```
