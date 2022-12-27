@@ -18,7 +18,7 @@ Physicals are always circles and thus have a radius as well as a mass. They alwa
 * [`goal.radius` / `goal.mass`](https://github.com/seekers-dev/seekers/wiki/Configuration#goal)
 
 ### Movement
-In "normal mode" (see [`physical.experimental-friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)), the following is performed every game step for every physical:
+In "normal mode" (see [`flags.experimental-friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#flags)), the following is performed every game step for every physical:
 1. The physical's velocity is multiplied by [`physical.friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)
 2. The physical's updated acceleration is added to its velocity. The lenght of the acceleration vector is always [`physical.max-speed`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)` * `[`physical.friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical). 
 3. The physical's velocity is added to its position.
