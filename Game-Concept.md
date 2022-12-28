@@ -36,7 +36,7 @@ Seekers have two attributes:
 1. **target** (Vector (position))
 2. **magnet strength** (float (number))
 
-Seekers always accelerate with the same constant acceleration towards their target.
+Seekers always accelerate towards their target.
 
 Their magnet can attract (positive magent strength) or repel (negative magnet strength) goals. This is useful when transporting goals to the camps.
 The magnet is considered "on" if its strength is unequal to zero.
