@@ -3,28 +3,28 @@ The following is the default configuration, as in [`default_config.ini`](../blob
 ## Global
 ```ini
 [global]
-# don't wait until all players have joined before starting the game
-auto-play=false
-# wait until every AI has submitted its orders before performing the next game tick
-wait-for-players=false
-# time until the game ends
+# wait until every AI has submitted its orders before performing the next game tick [bool]
+wait-for-players=true
+# time until the game ends [int]
 playtime=5000
-# frames per second
+# frames per second [int]
 fps=60
-# number of updates every frame
-speed=1
-# number of players (see auto-play)
+# number of updates every frame [int]
+speed=2
+# number of players (see auto-play) [int]
 players=2
-# number of seekers per player
+# number of seekers per player [int]
 seekers=5
-# number of goals
-goals=6
+# number of goals [int]
+goals=5
+# color threshold for avoidance of similar colors [float]
+color-threshold=200
 ```
 
 ## Map
 ```ini
 [map]
-# map dimensions
+# map dimensions [int]
 width=768
 height=768
 ```
@@ -32,7 +32,7 @@ height=768
 ## Camp
 ```ini
 [camp]
-# camp dimensions
+# camp dimensions [int]
 width=55
 height=55
 ```
@@ -40,33 +40,33 @@ height=55
 ## Physical
 ```ini
 [physical]
-# maximum velocity of any physical
+# a number whose product with physical.friction is the length of the acceleration vector of seekers [float]
 max-speed=5
-# friction of any physical
+# friction of any physical [float]
 friction=.02
 ```
 
 ## Seeker
 ```ini
 [seeker]
-# ratio of the thrust of a seeker when its magnet is active
+# ratio of the thrust of a seeker when its magnet is active [float]
 magnet-slowdown=.2
-# time until a seeker becomes active again
+# time until a seeker becomes active again [int]
 disabled-time=250
-# radius of a seeker
+# radius of a seeker [float]
 radius=10
-# mass of a seeker
+# mass of a seeker [float]
 mass=1
 ```
 
 ## Goal
 ```ini
 [goal]
-# time until a goal gets scored
+# time until a goal gets scored [int]
 scoring-time=100
-# radius of a goal
+# radius of a goal [float]
 radius=6
-# mass of a goal
+# mass of a goal [float]
 mass=.5
 ```
 
@@ -77,4 +77,9 @@ mass=.5
 experimental-friction=false
 # enable student's t-test, this requires scipy [bool]
 t-test=false
+# draw the game relative to [str]
+# center - the center of the map
+# player/<player_index>/<seeker_index> - the specified seeker of the specified player
+# goal/<goal_index> - the specified goal
+relative-drawing-to=center
 ```
