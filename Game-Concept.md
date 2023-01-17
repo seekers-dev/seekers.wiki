@@ -64,7 +64,7 @@ A player recieves a point when a goal stays in their camp for [`goal.scoring-tim
 * The time spent in a camp is accumulated, that means it can temporarily exit the camp.
 * If the goal enters another player's camp, its timer resets.
 
-When a goal is scored, it gets placed at a random location and gets assigned a different id.
+When a goal is scored, it gets placed at a random location.
 
 ## Players
 Every time the player's AI is called, it can change the
