@@ -18,7 +18,7 @@ seekers=5
 # number of goals [int]
 goals=5
 # color threshold for avoidance of similar colors [float]
-color-threshold=200
+color-threshold=0.1
 ```
 
 ## Map
@@ -40,8 +40,6 @@ height=55
 ## Physical
 ```ini
 [physical]
-# a number whose product with physical.friction is the length of the acceleration vector of seekers [float]
-max-speed=5
 # friction of any physical [float]
 friction=.02
 ```
@@ -49,6 +47,8 @@ friction=.02
 ## Seeker
 ```ini
 [seeker]
+# length of the acceleration vector of a seeker [float]
+thrust=0.1
 # ratio of the thrust of a seeker when its magnet is active [float]
 magnet-slowdown=.2
 # time until a seeker becomes active again [int]
