@@ -20,7 +20,7 @@ Physicals are always circles and thus have a radius as well as a mass. They alwa
 ### Movement
 In "normal mode" (see [`flags.experimental-friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#flags)), the following is performed every game step for every physical:
 1. The physical's velocity is multiplied by [`physical.friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)
-2. The physical's updated acceleration is added to its velocity. The lenght of the acceleration vector is always [`physical.max-speed`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical)` * `[`physical.friction`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical). 
+2. The physical's updated acceleration is added to its velocity. The length of the acceleration vector is [`seeker.thrust`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker) except when the magnet is turned on, see below. 
 3. The physical's velocity is added to its position.
 4. The physical's position is normalized to "wrap around the edges".
 
@@ -42,7 +42,7 @@ Their magnet can attract (positive magent strength) or repel (negative magnet st
 The magnet is considered "on" if its strength is unequal to zero.
 
 ### Magnet Slowdown
-As long as the magnet of as seeker is turned on, its [`physical.max-speed`](https://github.com/seekers-dev/seekers/wiki/Configuration#physical) gets multiplied by [`seeker.magnet-slowdown`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker). If the seeker turns its magnet back off, its `max-speed` resets.
+As long as the magnet of as seeker is turned on, its [`seeker.thrust`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker) gets multiplied by [`seeker.magnet-slowdown`](https://github.com/seekers-dev/seekers/wiki/Configuration#seeker). If the seeker turns its magnet back off, its `thrust` resets.
 
 ### Disabled Seekers
 If two seekers collide, they are at risk of getting disabled.
